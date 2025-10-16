@@ -39,7 +39,7 @@ An industry-grade multi-factor biometric authentication system that continuously
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/continuous-authentication-system.git
+   git clone https://github.com/ChiUkwuDi/continuous-authentication-system.git
    cd continuous-authentication-system
 
    Continuous Authentication System
